@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Pribadi</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            background-color: #f8f9fa;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        main {
+            display: flex;
+            flex-wrap: wrap;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        section.profile {
+            flex: 3;
+            padding: 10px;
+        }
+
+        aside {
+            flex: 1;
+            padding: 10px;
+            border-left: 2px solid #ddd;
+        }
+
+        img.profile-photo {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 2px solid #ccc;
+        }
+
+        h2 {
+            margin-top: 10px;
+            color: #333;
+        }
+
+        a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .multimedia {
+            margin-top: 20px;
+        }
+
+        video {
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        .attachments {
+            margin-top: 20px;
+        }
+
+        .attachments ul {
+            list-style-type: square;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.9em;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Website Profil Saya</h1>
+    </header>
+
+    <main>
+        <section class="profile">
+            <img src="foto/fotoproduk.png" alt="foto" class="profile-photo" width="50px">
+            <h2>AZI SYAHRIJAL</h2>
+            <p>
+                245 Blackfriars Road<br>
+                Lugdate House<br>
+                London, SE1 9UY
+            </p>
+            <p>
+                <strong>Email:</strong> <a href="mailto:firstname@surname.com">firstname@surname.com</a><br>
+                <strong>Telepon:</strong> 082381000972
+            </p>
+
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                Morbi consectetur nibh feugiat urna elementum facilisis. 
+                Nullam diam arcu, lobortis ut tincidunt vel, suscipit quis lectus.
+            </p>
+
+            <div class="multimedia">
+                <h3>Video Perkenalan</h3>
+                <video controls>
+                    <source src="video-profil.mp4" type="video/mp4">
+                    Browser Anda tidak mendukung tag video.
+                </video>
+            </div>
+
+            <div class="attachments">
+                <h3>Attachments</h3>
+                <ul>
+                    <li><a href="#">Lorem ipsum dolor sit amet</a></li>
+                    <li><a href="#">Lorem ipsum dolor sit amet</a></li>
+                    <li><a href="#">Lorem ipsum dolor sit amet</a></li>
+                    <li><a href="#">Lorem ipsum dolor sit amet</a></li>
+                </ul>
+            </div>
+        </section>
+
+        <aside>
+            <h3>Categories</h3>
+            <p>Lorem ipsum<br>dolor sit<br>amet<br>dolor sit</p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>© 2025 Nama Anda - STT Terpadu Nurul Fikri</p>
+    </footer>
+
+</body>
+</html>
